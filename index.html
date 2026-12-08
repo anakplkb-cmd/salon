@@ -89,6 +89,25 @@ button{background:0;color:var(--mu);font-size:10px;padding:5px 8px;border-radius
 .cbar{position:fixed;left:12px;right:12px;bottom:84px;z-index:4;background:linear-gradient(135deg,var(--p),var(--p2));color:#fff;border-radius:18px;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 8px 24px #7c6cf066;&.hide{display:none}.ic{width:18px;height:18px;vertical-align:-4px}}
 .btn:disabled{opacity:.5;cursor:not-allowed;box-shadow:none}
 .empty .ic{width:30px;height:30px;opacity:.45}
+/* ===== Tombol WhatsApp Customer Service ===== */
+#wa{position:fixed;right:14px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:6;display:flex;flex-direction:column;align-items:flex-end;gap:10px;max-width:calc(100vw - 28px)}
+.wa-fab{position:relative;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 24px #25d36680;animation:wig 6s ease-in-out infinite;transition:transform .2s;&:hover{transform:scale(1.08)}&:active{transform:scale(.94)}&::before,&::after{content:"";position:absolute;inset:0;border-radius:50%;background:#25D366;z-index:-1;animation:ring 2.4s ease-out infinite}&::after{animation-delay:1.2s}.wai{width:30px;height:30px;fill:#fff}}
+.wa-bd{position:absolute;top:-3px;right:-3px;min-width:20px;height:20px;border-radius:99px;background:#FF3B30;color:#fff;font-size:11px;display:grid;place-items:center;border:2px solid #fff;animation:bump 1.6s infinite;&.off{display:none}}
+.wa-tip{position:relative;background:#fff;border-radius:18px 18px 4px 18px;padding:11px 34px 11px 14px;max-width:250px;font-size:13.5px;font-weight:600;box-shadow:0 10px 30px #1e1b3a26;cursor:pointer;animation:wpop .55s cubic-bezier(.2,1.3,.4,1);&.off{display:none}.wv{display:inline-block;transform-origin:70% 70%;animation:wave 2s ease-in-out infinite}}
+.wa-x{position:absolute;top:6px;right:8px;width:22px;height:22px;border-radius:50%;background:0;color:var(--mu);font-size:18px;line-height:1;display:grid;place-items:center;&:hover{background:var(--bg)}}
+.wa-panel{width:min(340px,calc(100vw - 28px));background:#ECE5DD;border-radius:20px;overflow:hidden;box-shadow:0 18px 48px #1e1b3a40;transform-origin:bottom right;animation:wpop .35s cubic-bezier(.2,1.2,.4,1);&[hidden]{display:none}}
+.wa-h{position:relative;display:flex;align-items:center;gap:12px;padding:14px 16px;background:linear-gradient(135deg,#128C7E,#075E54);color:#fff;small{color:#ffffffcc;margin:0}.wa-x{color:#fff;top:12px;right:12px;&:hover{background:#ffffff26}}}
+.wa-av{position:relative;width:42px;height:42px;border-radius:50%;background:#fff;color:#075E54;font-weight:800;display:grid;place-items:center;flex:none;img{width:100%;height:100%;border-radius:50%;object-fit:contain}i{position:absolute;right:0;bottom:0;width:11px;height:11px;border-radius:50%;background:#4ADE80;border:2px solid #075E54}}
+.wa-b{padding:16px 14px 6px;min-height:150px}
+.wa-typing{display:inline-flex;gap:4px;background:#fff;padding:12px 14px;border-radius:4px 16px 16px 16px;i{width:7px;height:7px;border-radius:50%;background:#9AA0A6;animation:dot 1.2s infinite;&:nth-child(2){animation-delay:.2s}&:nth-child(3){animation-delay:.4s}}&[hidden]{display:none}}
+.wa-msg{background:#fff;border-radius:4px 16px 16px 16px;padding:10px 14px;max-width:92%;animation:wpop .4s;&[hidden]{display:none}p{margin:0 0 6px;font-size:13.5px}small{text-align:right;margin:0;font-size:10px}}
+.wa-q{display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin-top:12px;animation:in .4s;&[hidden]{display:none}button{background:#fff;color:#128C7E;border:1.5px solid #128C7E55;border-radius:99px;padding:8px 14px;font-size:13px;&:hover{background:#128C7E;color:#fff}}}
+.wa-go{width:calc(100% - 28px);margin:10px 14px 14px;background:#25D366;color:#fff;border-radius:99px;padding:12px;font-size:14px;display:flex;align-items:center;justify-content:center;gap:8px;box-shadow:0 6px 16px #25d36655;.wai{width:20px;height:20px;fill:#fff}&:active{transform:scale(.97)}}
+@media(min-width:768px){#wa{right:24px;bottom:24px}}
+#pwb{position:fixed;top:calc(var(--hh) + 10px);left:50%;transform:translateX(-50%);z-index:7;width:min(440px,calc(100vw - 24px));&:empty{display:none}.pb{background:#fff;border-radius:20px;padding:12px 14px;box-shadow:0 14px 40px #1e1b3a30;display:flex;align-items:center;gap:12px;animation:pbin .4s;>div:nth-child(2){flex:1;min-width:0}b{display:block}small{margin:0}.ico{width:44px;height:44px;border-radius:12px;flex:none;background:linear-gradient(135deg,#8B7CF6,#5B4BD6);color:#fff;display:grid;place-items:center;overflow:hidden;img{width:100%;height:100%;object-fit:contain;background:#fff}}}}
+#off{position:fixed;left:0;right:0;top:var(--hh);z-index:7;background:#1E1B3A;color:#fff;text-align:center;padding:6px;font-size:12px;&:empty{display:none}}
+.ib{margin-left:auto}
+.row .ib{margin-left:0}
 /* ===== RESPONSIF: HP < 768 | Tablet 768-1099 | Laptop 1100-1599 | Layar lebar 1600+ ===== */
 .tn,.cta{display:none}
 .lst{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;>.card{margin:0}>.empty{grid-column:1/-1}}
@@ -120,6 +139,7 @@ button{background:0;color:var(--mu);font-size:10px;padding:5px 8px;border-radius
  #ft{padding:36px 28px 28px;.ftw{grid-template-columns:1.4fr 1fr 1fr}.ftw,.ftb{max-width:calc(var(--mw) - 56px)}}
  &[data-role=Publik] #main{min-height:calc(100vh - var(--hh) - 235px)}
  .cbar{left:calc(var(--sw) + 16px);right:16px;bottom:20px}
+ .ib{margin-left:0}
  &[data-v=cek] #main>*{max-width:640px;margin-left:auto;margin-right:auto}
  &[data-v=setting] #main>*{max-width:820px;margin-left:auto;margin-right:auto}
 }
@@ -151,17 +171,24 @@ button{background:0;color:var(--mu);font-size:10px;padding:5px 8px;border-radius
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 }
 @keyframes in{from{opacity:0;transform:translateY(10px)}}
+@keyframes pbin{from{opacity:0;transform:translateY(-10px)}}
 @keyframes fl{50%{transform:translateY(-10px)}}
 @keyframes cut{from{transform:rotate(-18deg) scale(1)}to{transform:rotate(18deg) scale(1.15)}}
 @keyframes sh{to{background-position:-200% 0}}
 @keyframes gr{from{height:0!important}}
+@keyframes ring{0%{transform:scale(1);opacity:.55}100%{transform:scale(1.9);opacity:0}}
+@keyframes wig{0%,84%,100%{transform:rotate(0) translateY(0)}86%{transform:rotate(-14deg) translateY(-3px)}89%{transform:rotate(14deg) translateY(-3px)}92%{transform:rotate(-9deg)}95%{transform:rotate(6deg)}}
+@keyframes wpop{0%{opacity:0;transform:translateY(12px) scale(.8)}100%{opacity:1;transform:none}}
+@keyframes wave{0%,60%,100%{transform:rotate(0)}10%,30%{transform:rotate(18deg)}20%,40%{transform:rotate(-10deg)}50%{transform:rotate(12deg)}}
+@keyframes dot{0%,60%,100%{opacity:.35;transform:translateY(0)}30%{opacity:1;transform:translateY(-4px)}}
+@keyframes bump{0%,100%{transform:scale(1)}50%{transform:scale(1.18)}}
 </style>
 
 <div id="sa">
  <div id="splash"><span class="spk" style="top:22%;left:18%">✨</span><span class="spk" style="top:30%;right:16%;animation-delay:.8s">💜</span><span class="spk" style="bottom:22%;left:25%;animation-delay:1.5s">✨</span>
   <div class="sc"><svg class="ic" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg></div><h1 id="snm">Glow Salon</h1><div class="bar"><i id="sbar"></i></div><small id="smsg" style="color:#fffc">Menyiapkan salon...</small></div>
  <header id="hd"></header><main id="main"></main><footer id="ft"></footer><nav id="nav"></nav>
- <div id="ld"><div class="sp"><svg class="ic" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg></div></div><div id="md"></div><div id="tw"></div>
+ <div id="pwb"></div><div id="off"></div><div id="ld"><div class="sp"><svg class="ic" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg></div></div><div id="md"></div><div id="tw"></div><div id="wa" style="display:none"></div>
 </div>
 
 <script>
@@ -169,8 +196,9 @@ button{background:0;color:var(--mu);font-size:10px;padding:5px 8px;border-radius
 // UBAH IS_PREVIEW KE false JIKA AKAN DI-DEPLOY KE BLOGGER
 const IS_PREVIEW = false; // Set default true untuk Canvas
 const GAS_URL = "https://script.google.com/macros/s/AKfycbwu2tENQ28-9PbtmYlU1Y3xx0Vbm2iobvXwBGxuPolFs3MwRQo3QuvSXTGRDqFkPpFY/exec";
+const SW_URL = ""; // isi "sw.js" hanya jika di-hosting bersama file sw.js (lihat paket PWA). Di Blogger biarkan kosong.
 let NAMA = "Glow Salon";
-const CFG={NamaSalon:"Glow Salon",Logo:"",Alamat:"",Telp:"",WhatsApp:"",FooterNota:"Terima kasih atas kunjungan Anda",Kertas:"80",AutoCetak:"1"};
+const CFG={NamaSalon:"Glow Salon",Logo:"",Alamat:"",Telp:"",WhatsApp:"",FooterNota:"Terima kasih atas kunjungan Anda",Kertas:"80",AutoCetak:"1",SapaWA:"Hello! 👋 Ada yang bisa kami bantu?"};
 
 const S={user:null,token:'',v:'home',pos:posNew(),pub:null};
 const $=s=>document.querySelector('#sa '+s);
@@ -206,14 +234,17 @@ play:'<path d="m7 4 13 8-13 8z"/>',
 printer:'<path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="7" rx="1"/>',
 refresh:'<path d="M3 12a9 9 0 0 1 15.5-6.2L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.5 6.2L3 16M3 21v-5h5"/>'};
 IC.plus='<path d="M12 5v14M5 12h14"/>';
+IC.download='<path d="M12 3v12M7 10l5 5 5-5M5 21h14"/>';
 IC.chat='<path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 20.5l1.6-5.4A8.5 8.5 0 1 1 21 11.5z"/>';
 IC.settings='<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>';
 const ic=n=>`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${IC[n]||''}</svg>`;
-function applyCfg(c){Object.assign(CFG,c);NAMA=CFG.NamaSalon||'Salon';try{localStorage.setItem('salon_cfg',JSON.stringify(CFG))}catch(e){}
+function applyCfg(c){Object.assign(CFG,c);if(CFG.SapaWA==='Halo!'+' 👋 Ada yang bisa kami bantu?')CFG.SapaWA='Hello! 👋 Ada yang bisa kami bantu?';NAMA=CFG.NamaSalon||'Salon';try{localStorage.setItem('salon_cfg',JSON.stringify(CFG))}catch(e){}
  const n=$('#snm');if(n)n.textContent=NAMA;const sc=$('#splash .sc');if(sc)sc.innerHTML=CFG.Logo?`<img class="sl" src="${esc(CFG.Logo)}" alt="">`:ic('scissors');
- if($('#hd').innerHTML)drawNav()}
+ if($('#hd').innerHTML)drawNav();try{clearTimeout(S.pt);S.pt=setTimeout(pwaInit,800)}catch(e){}}
 try{const c=JSON.parse(localStorage.getItem('salon_cfg')||'null');if(c)applyCfg(c)}catch(e){}
-async function loadPub(){const d=await call('publicData');S.pub=d;if(d.setting)applyCfg(d.setting);return d}
+async function loadPub(){let d;try{d=await call('publicData');try{const c={...d};delete c.setting;localStorage.setItem('salon_pub',JSON.stringify(c))}catch(e){}}
+ catch(e){let c=null;try{c=JSON.parse(localStorage.getItem('salon_pub')||'null')}catch(x){}if(!c)throw e;d=c;toast('Mode offline: menampilkan data terakhir',1)}
+ S.pub=d;if(d.setting)applyCfg(d.setting);return d}
 const waNum=h=>{let n=String(h||'').replace(/\D/g,'');if(n.startsWith('0'))n='62'+n.slice(1);else if(n.startsWith('8'))n='62'+n;return n};
 const linkKode=k=>location.origin+location.pathname+'?kode='+encodeURIComponent(k);
 const STX={Menunggu:'sudah kami terima dan menunggu konfirmasi',Dikonfirmasi:'sudah dikonfirmasi',Proses:'sedang kami kerjakan',Selesai:'sudah selesai',Lunas:'sudah selesai dan lunas',Batal:'dibatalkan'};
@@ -234,7 +265,7 @@ const U=(i,n,u,r,k)=>({ID:'U'+i,Nama:n,Username:u,Password:'edudigital',Role:r,N
 const L=(i,n,k,h,d,g)=>({ID:'L'+i,Nama:n,Kategori:k,Harga:h,Durasi:d,Gambar:g,Status:'Aktif'});
 const DB={Users:[U(1,'Admin Salon','admin','Admin',0),U(2,'Kasir Salon','kasir','Kasir',0),U(3,'Rina Pegawai','pegawai','Pegawai',40),U(4,'Dewi Anjani','dewi','Pegawai',35),U(5,'Sari Putri','sari','Pegawai',35)],
 Layanan:[L(1,'Potong Rambut','Rambut',60000,45,un('1522337360788-8b13dee7a37e')),L(2,'Creambath','Rambut',85000,60,un('1560066984-138dadb4c035')),L(3,'Manicure & Pedicure','Kuku',120000,75,un('1604654894610-df63bc536371')),L(4,'Facial Glow','Wajah',150000,60,un('1570172619644-dfd03ed5d881')),L(5,'Makeup Pesta','Makeup',250000,90,un('1487412947147-5cebf100ffc2')),L(6,'Body Spa','Spa',200000,90,un('1540555700478-4be289fbecef'))],
-Booking:[],Transaksi:[],DetailTransaksi:[],Gaji:[],Set:{NamaSalon:'Glow Salon',Logo:'',Alamat:'Jl. Contoh No. 1, Mataram',Telp:'0370-123456',WhatsApp:'081234567890',FooterNota:'Terima kasih atas kunjungan Anda',Kertas:'80',AutoCetak:'1'}};
+Booking:[],Transaksi:[],DetailTransaksi:[],Gaji:[],Set:{NamaSalon:'Glow Salon',Logo:'',Alamat:'Jl. Contoh No. 1, Mataram',Telp:'0370-123456',WhatsApp:'081234567890',FooterNota:'Terima kasih atas kunjungan Anda',Kertas:'80',AutoCetak:'1',SapaWA:'Hello! 👋 Ada yang bisa kami bantu?'}};
 const bk=(o,s='Menunggu')=>{const l=DB.Layanan.find(x=>x.ID==o.layananId),p=DB.Users.find(x=>x.ID==o.pegawaiId);return{ID:'B'+Date.now()+Math.random().toString(36).slice(2,5),Kode:'BK'+Math.random().toString(36).slice(2,7).toUpperCase(),Nama:o.nama,NoHP:o.hp,LayananID:o.layananId,LayananNama:l?.Nama,PegawaiID:o.pegawaiId,PegawaiNama:p?.Nama,Tanggal:o.tanggal,Jam:o.jam,Status:s,Catatan:o.catatan||''}};
 (()=>{for(let i=6;i>=0;i--){const d=new Date(Date.now()-i*864e5).toISOString().slice(0,10);for(let k=0;k<2+(i%3);k++){const l=DB.Layanan[(i+k)%6],p=DB.Users[2+(k%3)],id='T'+i+k;DB.Transaksi.push({ID:id,NoStruk:'INV-'+id,Nama:'Pelanggan',Subtotal:l.Harga,Diskon:0,Total:l.Harga,Metode:'Tunai',Tanggal:d});DB.DetailTransaksi.push({ID:'D'+id,TransaksiID:id,Nama:l.Nama,Harga:l.Harga,PegawaiID:p.ID,Komisi:l.Harga*p.Komisi/100,Tanggal:d})}}
 [['Maya','L1','U3','Dikonfirmasi','10:00'],['Intan','L3','U4','Menunggu','13:00'],['Lisa','L4','U3','Proses','15:30']].forEach(([n,l,p,s,j])=>DB.Booking.push(bk({nama:n,hp:'0813000111',layananId:l,pegawaiId:p,tanggal:today(),jam:j},s)))})();
@@ -272,8 +303,8 @@ function mock(a,p){
 }
 async function call(a,p={}){
  if(IS_PREVIEW){await sleep(450);return mock(a,JSON.parse(JSON.stringify(p)))}
- const r=await fetch(GAS_URL,{method:'POST',body:JSON.stringify({action:a,token:S.token,...p})});
- const j=await r.json();if(!j.ok){if(String(j.msg).startsWith('Aksi tidak dikenal'))throw Error('Backend belum diperbarui. Tempel ulang Code.gs terbaru, jalankan setupDatabase, lalu Deploy > Kelola deployment > Versi baru.');throw Error(j.msg||'Terjadi kesalahan')}return j;
+ let r;try{r=await fetch(GAS_URL,{method:'POST',body:JSON.stringify({action:a,token:S.token,...p})})}catch(e){throw Error(navigator.onLine===false?'Anda sedang offline. Periksa koneksi internet.':'Tidak dapat terhubung ke server. Periksa koneksi internet dan URL GAS.')}
+ let j;try{j=await r.json()}catch(e){throw Error('Respons server tidak valid. Pastikan Web App di-deploy dengan akses "Siapa saja".')}if(!j.ok){if(String(j.msg).startsWith('Aksi tidak dikenal'))throw Error('Backend belum diperbarui. Tempel ulang Code.gs terbaru, jalankan setupDatabase, lalu Deploy > Kelola deployment > Versi baru.');throw Error(j.msg||'Terjadi kesalahan')}return j;
 }
 
 /* ===== UI HELPER ===== */
@@ -286,14 +317,69 @@ Admin:[['dash','dash','Dashboard'],['booking','calendar','Booking'],['pos','card
 Kasir:[['dash','dash','Beranda'],['booking','calendar','Booking'],['pos','card','Kasir'],['laporan','receipt','Riwayat']],
 Pegawai:[['tugas','clip','Tugas'],['komisi','banknote','Komisi'],['gajiku','wallet','Gaji'],['profil','user','Profil']]};
 const role=()=>S.user?.Role||'Publik';
-const PUBNAV=()=>`<nav class="tn">${NAV.Publik.map(([v,i,l])=>`<button class="${S.v==v?'on':''}" onclick="go('${v}')">${l}</button>`).join('')}</nav><button class="btn sm cta" onclick="go('book')">${ic('calendar')} Booking sekarang</button>`;
+const WAI='<svg class="wai" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>';
+const WAQ=()=>[['Tanya layanan dan harga','Halo '+NAMA+', saya ingin bertanya tentang layanan dan harga.'],['Saya ingin booking','Halo '+NAMA+', saya ingin booking.'],['Tanya jadwal / kode booking','Halo '+NAMA+', saya ingin menanyakan jadwal booking saya.']];
+function waCS(t){const n=waNum(CFG.WhatsApp);if(n.length<10)return toast('Nomor WhatsApp belum diatur',1);window.open('https://wa.me/'+n+'?text='+encodeURIComponent(t),'_blank','noopener')}
+const waQ=i=>waCS(WAQ()[i][1]);
+function waH(){const ava=CFG.Logo?`<img src="${esc(CFG.Logo)}" alt="">`:'CS';
+ return `<div class="wa-tip off" id="watip" onclick="waToggle(1)"><span>${esc(CFG.SapaWA).replace('👋','<span class="wv">👋</span>')}</span><button class="wa-x" aria-label="Tutup sapaan" onclick="event.stopPropagation();waTip(0,1)">×</button></div>
+<div class="wa-panel" id="wapn" hidden><div class="wa-h"><span class="wa-av">${ava}<i></i></span><div><b>Customer Service</b><small>Online • membalas dengan cepat</small></div><button class="wa-x" aria-label="Tutup" onclick="waToggle(0)">×</button></div>
+<div class="wa-b"><div class="wa-typing" id="watyp"><i></i><i></i><i></i></div><div class="wa-msg" id="wamsg" hidden><p><b>${esc(CFG.SapaWA)}</b></p><p>Selamat datang di ${esc(NAMA)}. Pilih topik di bawah atau langsung chat dengan kami.</p><small>Sekarang</small></div>
+<div class="wa-q" id="waq" hidden>${WAQ().map((q,i)=>`<button onclick="waQ(${i})">${esc(q[0])}</button>`).join('')}</div></div>
+<button class="wa-go" onclick="waCS('Halo '+NAMA+', saya ingin bertanya.')">${WAI} Mulai chat WhatsApp</button></div>
+<button class="wa-fab" id="wafab" aria-label="Chat WhatsApp Customer Service" onclick="waToggle()">${WAI}<b class="wa-bd" id="wabd">1</b></button>`}
+function waTip(on,dismiss){const t=$('#watip');if(!t)return;t.classList.toggle('off',!on);if(on){t.style.animation='none';void t.offsetWidth;t.style.animation=''}if(dismiss)S.waX=1}
+function waToggle(f){const pn=$('#wapn');if(!pn)return;const open=f===undefined?pn.hidden:!!f;S.waOpen=open;pn.hidden=!open;
+ if(open){waTip(0);const b=$('#wabd');if(b)b.classList.add('off');$('#watyp').hidden=false;$('#wamsg').hidden=true;$('#waq').hidden=true;
+  clearTimeout(S.waTy);S.waTy=setTimeout(()=>{if(!S.waOpen)return;$('#watyp').hidden=true;$('#wamsg').hidden=false;setTimeout(()=>{const q=$('#waq');if(q&&S.waOpen)q.hidden=false},350)},1100)}}
+function waLoop(){if(S.waLoop)return;S.waLoop=1;const cyc=()=>{const w=$('#wa');if(S.waX||S.waOpen||!w||w.style.display=='none')return;waTip(1);setTimeout(()=>{if(!S.waOpen)waTip(0)},8000)};setTimeout(cyc,2500);setInterval(cyc,40000)}
+function waDraw(){const el=$('#wa');if(!el)return;const on=role()=='Publik'&&S.v!='login'&&waNum(CFG.WhatsApp).length>=10;el.style.display=on?'':'none';if(!on)return;
+ const key=[CFG.WhatsApp,CFG.SapaWA,NAMA,String(CFG.Logo).length].join('|');if(el.dataset.k!==key){S.waOpen=false;el.innerHTML=waH();el.dataset.k=key}waLoop()}
+/* ===== PWA: pasang aplikasi, offline, manifest dinamis ===== */
+const isStandalone=()=>{try{return matchMedia('(display-mode: standalone)').matches||navigator.standalone===true}catch(e){return false}};
+const isIOS=()=>/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+const canInstall=()=>!isStandalone()&&!!(S.dip||isIOS());
+const instBtn=()=>canInstall()?`<button class="x ib" onclick="installApp()" title="Pasang aplikasi" aria-label="Pasang aplikasi">${ic('download')}</button>`:'';
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();S.dip=e;if($('#hd').innerHTML)drawNav();pwaBanner()});
+window.addEventListener('appinstalled',()=>{S.dip=null;if($('#hd').innerHTML)drawNav();const b=$('#pwb');if(b)b.innerHTML='';toast('Aplikasi berhasil dipasang')});
+function offDraw(){const o=$('#off');if(o)o.textContent=navigator.onLine?'':'Anda sedang offline. Beberapa fitur tidak tersedia.'}
+window.addEventListener('online',()=>{offDraw();toast('Kembali online')});window.addEventListener('offline',offDraw);
+async function installApp(){const d=S.dip;
+ if(d){d.prompt();try{await d.userChoice}catch(e){}S.dip=null;drawNav();const b=$('#pwb');if(b)b.innerHTML='';return}
+ modal(isIOS()?`<h3>Pasang di iPhone / iPad</h3><p class="mu" style="margin-bottom:10px">Buka halaman ini di <b>Safari</b>, lalu:</p><p>1. Ketuk tombol <b>Bagikan</b> (kotak dengan panah ke atas)</p><p>2. Pilih <b>Tambahkan ke Layar Utama</b></p><p>3. Ketuk <b>Tambah</b></p><div class="acts"><button class="btn sm" onclick="closeM()">Mengerti</button></div>`:`<h3>Pasang aplikasi</h3><p class="mu" style="margin-bottom:10px">Buka menu browser (titik tiga), lalu pilih <b>Instal aplikasi</b> atau <b>Tambahkan ke layar utama</b>.</p><div class="acts"><button class="btn sm" onclick="closeM()">Mengerti</button></div>`)}
+function pwaBanner(){let dis=false;try{dis=localStorage.getItem('pwa_dis')=='1'}catch(e){}const b=$('#pwb');if(!b||dis)return;
+ setTimeout(()=>{if(role()!='Publik'||!S.dip||isStandalone())return;b.innerHTML=`<div class="pb"><div class="ico">${CFG.Logo?`<img src="${esc(CFG.Logo)}" alt="">`:ic('scissors')}</div><div><b>Pasang aplikasi ${esc(NAMA)}</b><small>Akses cepat dari layar utama</small></div><button class="btn sm" onclick="installApp()">Pasang</button><button class="x" onclick="pwaDis()" aria-label="Tutup">${ic('x')}</button></div>`},6000)}
+function pwaDis(){try{localStorage.setItem('pwa_dis','1')}catch(e){}const b=$('#pwb');if(b)b.innerHTML=''}
+function pwaIcon(sz,mask){return new Promise(res=>{const c=document.createElement('canvas');c.width=c.height=sz;const x=c.getContext('2d');
+ const g=x.createLinearGradient(0,0,sz,sz);g.addColorStop(0,'#8B7CF6');g.addColorStop(1,'#5B4BD6');x.fillStyle=g;
+ if(mask||sz==180){x.fillRect(0,0,sz,sz)}else{x.beginPath();if(x.roundRect)x.roundRect(0,0,sz,sz,sz*.22);else x.rect(0,0,sz,sz);x.fill()}
+ const fin=()=>res(c.toDataURL('image/png')),sc=()=>{const k=mask?.5:.58,t=sz*k/24;x.save();x.translate((sz-24*t)/2,(sz-24*t)/2);x.scale(t,t);x.strokeStyle='#fff';x.lineWidth=2;x.lineCap='round';x.lineJoin='round';
+  x.beginPath();x.arc(6,6,3,0,Math.PI*2);x.stroke();x.beginPath();x.arc(6,18,3,0,Math.PI*2);x.stroke();x.stroke(new Path2D('M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12'));x.restore()};
+ if(CFG.Logo){const im=new Image();im.onload=()=>{const box=sz*(mask?.56:.66),bx=(sz-box)/2;x.fillStyle='#fff';x.beginPath();if(x.roundRect)x.roundRect(bx,bx,box,box,box*.2);else x.rect(bx,bx,box,box);x.fill();
+   const m=box*.86,q=Math.min(m/im.width,m/im.height);x.drawImage(im,(sz-im.width*q)/2,(sz-im.height*q)/2,im.width*q,im.height*q);fin()};im.onerror=()=>{sc();fin()};im.src=CFG.Logo}else{sc();fin()}})}
+async function pwaInit(){try{
+ if(!/^https?:$/.test(location.protocol))return;
+ const H=document.head,add=(t,a)=>{const e=document.createElement(t);Object.keys(a).forEach(k=>e.setAttribute(k,a[k]));e.setAttribute('data-pwa','1');H.append(e)};
+ H.querySelectorAll('[data-pwa]').forEach(e=>e.remove());
+ if(!H.querySelector('meta[name=theme-color]'))add('meta',{name:'theme-color',content:'#7C6CF0'});
+ add('meta',{name:'mobile-web-app-capable',content:'yes'});add('meta',{name:'apple-mobile-web-app-capable',content:'yes'});add('meta',{name:'apple-mobile-web-app-title',content:NAMA});add('meta',{name:'apple-mobile-web-app-status-bar-style',content:'default'});
+ const[i180,i192,i512,m512]=await Promise.all([pwaIcon(180),pwaIcon(192),pwaIcon(512),pwaIcon(512,1)]);
+ if(!H.querySelector('link[rel=apple-touch-icon]'))add('link',{rel:'apple-touch-icon',href:i180});
+ if(!H.querySelector('link[rel=manifest]')){const base=location.origin+location.pathname;
+  const man={id:base,name:NAMA,short_name:NAMA.length>12?NAMA.slice(0,12):NAMA,description:'Booking salon online dan kasir',start_url:base,scope:location.origin+'/',display:'standalone',background_color:'#F8F7FF',theme_color:'#7C6CF0',lang:'id',
+   icons:[{src:i192,sizes:'192x192',type:'image/png',purpose:'any'},{src:i512,sizes:'512x512',type:'image/png',purpose:'any'},{src:m512,sizes:'512x512',type:'image/png',purpose:'maskable'}],
+   shortcuts:[{name:'Booking',url:base+'?v=book'},{name:'Cek status booking',url:base+'?v=cek'}]};
+  add('link',{rel:'manifest',href:URL.createObjectURL(new Blob([JSON.stringify(man)],{type:'application/manifest+json'}))})}
+ if(SW_URL&&'serviceWorker' in navigator&&!S.swr){S.swr=1;navigator.serviceWorker.register(SW_URL).catch(()=>{})}
+ }catch(e){}}
+const PUBNAV=()=>`<nav class="tn">${NAV.Publik.map(([v,i,l])=>`<button class="${S.v==v?'on':''}" onclick="go('${v}')">${l}</button>`).join('')}</nav><button class="btn sm cta" onclick="go('book')">${ic('calendar')} Booking sekarang</button>${instBtn()}`;
 function waHub(){const n=waNum(CFG.WhatsApp);if(n.length<10)return toast('Nomor WhatsApp salon belum diatur',1);window.open('https://wa.me/'+n+'?text='+encodeURIComponent('Halo '+NAMA+', saya ingin bertanya.'),'_blank','noopener')}
-const foot=()=>`<div class="ftw"><div><b class="lo">${CFG.Logo?`<img class="blg" src="${esc(CFG.Logo)}" alt="">`:ic('scissors')} ${esc(NAMA)}</b><p>Perawatan rambut, kuku, wajah, dan kecantikan. Booking online, tanpa antre.</p></div><div><b>Kontak</b>${CFG.Alamat?`<p>${esc(CFG.Alamat)}</p>`:''}${CFG.Telp?`<p>Telp ${esc(CFG.Telp)}</p>`:''}${CFG.WhatsApp?`<button class="btn sm" style="margin-top:6px" onclick="waHub()">${ic('chat')} Chat WhatsApp</button>`:''}</div><div><b>Menu</b>${NAV.Publik.map(([v,i,l])=>`<button class="lk" onclick="go('${v}');$('#main').scrollTop=0">${l=='Staf'?'Login staf':l}</button>`).join('')}</div></div><div class="ftb">© ${new Date().getFullYear()} ${esc(NAMA)}. Semua hak dilindungi.</div>`;
+const foot=()=>`<div class="ftw"><div><b class="lo">${CFG.Logo?`<img class="blg" src="${esc(CFG.Logo)}" alt="">`:ic('scissors')} ${esc(NAMA)}</b><p>Perawatan rambut, kuku, wajah, dan kecantikan. Booking online, tanpa antre.</p></div><div><b>Kontak</b>${CFG.Alamat?`<p>${esc(CFG.Alamat)}</p>`:''}${CFG.Telp?`<p>Telp ${esc(CFG.Telp)}</p>`:''}${CFG.WhatsApp?`<button class="btn sm" style="margin-top:6px" onclick="waHub()">${ic('chat')} Chat WhatsApp</button>`:''}</div><div><b>Menu</b>${NAV.Publik.map(([v,i,l])=>`<button class="lk" onclick="go('${v}');$('#main').scrollTop=0">${l=='Staf'?'Login staf':l}</button>`).join('')}${canInstall()?`<button class="lk" onclick="installApp()">Pasang aplikasi</button>`:''}</div></div><div class="ftb">© ${new Date().getFullYear()} ${esc(NAMA)}. Semua hak dilindungi.</div>`;
 function drawFoot(){const f=$('#ft');if(f)f.innerHTML=role()=='Publik'?foot():''}
 function gridify(m){if(!m||!m.children)return;let run=[];const flush=()=>{if(run.some(e=>e.matches('.card'))){const w=document.createElement('div');w.className='lst';run[0].before(w);run.forEach(e=>w.append(e))}run=[]};
  [...m.children].forEach(k=>{if(k.matches('.card.li,.card.bc,.card.gc,.empty'))run.push(k);else flush()});flush()}
-function drawNav(){const ro=document.getElementById?document.getElementById('sa'):null;if(ro){ro.dataset.role=role();ro.dataset.v=S.v}drawFoot();$('#nav').innerHTML=NAV[role()].map(([v,i,l])=>`<button class="${S.v==v?'on':''}" onclick="go('${v}')"><i>${ic(i)}</i>${l}</button>`).join('');
- $('#hd').innerHTML=`<b class="lo">${CFG.Logo?`<img class="blg" src="${esc(CFG.Logo)}" alt="">`:ic('scissors')} ${esc(NAMA)}</b>${role()=='Publik'?PUBNAV():''}${S.user?`<span class="row"><small>${esc(S.user.Role)}</small>${S.user.Role=='Admin'?`<button class="x" onclick="go('setting')" title="Pengaturan salon">${ic('settings')}</button>`:''}<button class="x" onclick="pwSelf()" title="Ganti password">${ic('key')}</button><button class="x" onclick="logout()" title="Keluar">${ic('logout')}</button></span>`:''}`}
+function drawNav(){const ro=document.getElementById?document.getElementById('sa'):null;if(ro){ro.dataset.role=role();ro.dataset.v=S.v}drawFoot();waDraw();offDraw();$('#nav').innerHTML=NAV[role()].map(([v,i,l])=>`<button class="${S.v==v?'on':''}" onclick="go('${v}')"><i>${ic(i)}</i>${l}</button>`).join('');
+ $('#hd').innerHTML=`<b class="lo">${CFG.Logo?`<img class="blg" src="${esc(CFG.Logo)}" alt="">`:ic('scissors')} ${esc(NAMA)}</b>${role()=='Publik'?PUBNAV():''}${S.user?`<span class="row"><small>${esc(S.user.Role)}</small>${instBtn()}${S.user.Role=='Admin'?`<button class="x" onclick="go('setting')" title="Pengaturan salon">${ic('settings')}</button>`:''}<button class="x" onclick="pwSelf()" title="Ganti password">${ic('key')}</button><button class="x" onclick="logout()" title="Keluar">${ic('logout')}</button></span>`:''}`}
 const sk=()=>'<div class="card sk"></div>'.repeat(4);
 function go(v){S.v=v;drawNav();const m=$('#main');m.classList.toggle('wide',v=='pos');m.innerHTML=sk();P[v]().then(h=>{if(S.v==v){m.innerHTML=h;gridify(m);m.scrollTop=0;$('#main').style.animation='none';void m.offsetWidth;m.style.animation=''}}).catch(e=>{m.innerHTML=`<div class="empty">⚠️ ${esc(e.message)}<br><br><button class="btn sm" onclick="go('${v}')">Coba lagi</button></div>`})}
 function logout(){S.user=null;S.token='';S.pos=posNew();go('home')}
@@ -436,7 +522,7 @@ P.setting=async()=>{if(role()!='Admin')throw Error('Akses ditolak');await loadPu
  const f=(id,l,v,ph='')=>`<label>${l}<input id="${id}" value="${esc(v)}" placeholder="${ph}"></label>`;
  const warn=S.pub&&S.pub.setting?'':'<div class="card" style="background:#FFF1D6;color:#7A5200">Backend belum mengirim data pengaturan. Tempel ulang Code.gs terbaru, jalankan <b>setupDatabase</b>, lalu buat <b>versi deployment baru</b>.</div>';
  return `${warn}<h2 class="pt">Pengaturan Salon</h2><p class="mu" style="margin-bottom:12px">Nama, logo, dan nota cetak</p>
-<div class="card"><b>Identitas usaha</b><div style="height:12px"></div>${f('cf_nama','Nama usaha',CFG.NamaSalon)}${f('cf_alamat','Alamat',CFG.Alamat,'Jl. ...')}${f('cf_telp','Telepon',CFG.Telp,'0370-...')}${f('cf_wa','WhatsApp salon (untuk pelanggan)',CFG.WhatsApp,'08xxxxxxxxxx')}
+<div class="card"><b>Identitas usaha</b><div style="height:12px"></div>${f('cf_nama','Nama usaha',CFG.NamaSalon)}${f('cf_alamat','Alamat',CFG.Alamat,'Jl. ...')}${f('cf_telp','Telepon',CFG.Telp,'0370-...')}${f('cf_wa','Nomor WhatsApp Customer Service',CFG.WhatsApp,'08xxxxxxxxxx')}${f('cf_sapa','Teks sapaan tombol WhatsApp',CFG.SapaWA,'Halo! Ada yang bisa kami bantu?')}
 <label>Logo usaha (gambar akan dikecilkan otomatis)<input type="file" accept="image/*" onchange="readLogo(this)"></label>
 <div class="row" style="justify-content:flex-start;margin-bottom:6px"><img id="lgp" class="lgi" style="${CFG.Logo?'':'display:none;'}margin:0" src="${esc(CFG.Logo)}" alt=""><button class="btn sm gh" onclick="S.cfgLogo='';$('#lgp').style.display='none'">${ic('trash')} Hapus logo</button></div></div>
 <div class="card"><b>Nota</b><div style="height:12px"></div>${f('cf_footer','Teks bawah nota',CFG.FooterNota)}
@@ -448,7 +534,7 @@ function readLogo(inp){const f=inp.files[0];if(!f)return;const fr=new FileReader
   for(let t=0;t<5;t++){const k=Math.min(1,m/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.max(1,Math.round(im.width*k));c.height=Math.max(1,Math.round(im.height*k));const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(im,0,0,c.width,c.height);d=c.toDataURL('image/jpeg',.85);if(d.length<=42000)break;m*=.75}
   if(d.length>42000)return toast('Logo terlalu besar, pilih gambar lain',1);S.cfgLogo=d;const pv=$('#lgp');pv.src=d;pv.style.display='block'};im.onerror=()=>toast('File bukan gambar yang valid',1);im.src=fr.result};fr.readAsDataURL(f)}
 async function saveCfg(){const v=i=>$('#'+i).value.trim();if(!v('cf_nama'))return toast('Nama usaha wajib diisi',1);
- const s={NamaSalon:v('cf_nama'),Alamat:v('cf_alamat'),Telp:v('cf_telp'),WhatsApp:v('cf_wa'),FooterNota:v('cf_footer'),Kertas:v('cf_kertas'),AutoCetak:v('cf_auto'),Logo:S.cfgLogo||''};
+ const s={NamaSalon:v('cf_nama'),Alamat:v('cf_alamat'),Telp:v('cf_telp'),WhatsApp:v('cf_wa'),SapaWA:v('cf_sapa')||'Hello! 👋 Ada yang bisa kami bantu?',FooterNota:v('cf_footer'),Kertas:v('cf_kertas'),AutoCetak:v('cf_auto'),Logo:S.cfgLogo||''};
  const r=await run(()=>call('saveSettings',{settings:s}));if(r){applyCfg(r.setting);toast('Pengaturan tersimpan');go('setting')}}
 function testNota(){printHTML(rcH({NoStruk:'INV-CONTOH',Tanggal:today(),Kasir:S.user.Nama,Nama:'Pelanggan Contoh',Subtotal:150000,Diskon:0,Total:150000,Metode:'Tunai',Dibayar:200000,Kembalian:50000},[{Nama:'Facial Glow',Harga:150000}]),$('#cf_kertas').value)}
 
@@ -480,5 +566,5 @@ P.profil=async()=>`<div class="card lg"><div class="av big"><i>${esc(S.user.Nama
  await Promise.all([sleep(2200),Promise.race([call('publicData').then(d=>{S.pub=d;if(d.setting)applyCfg(d.setting)}).catch(()=>{}),sleep(4000)])]);
  clearInterval(iv);bar.style.width='100%';$('#splash').classList.add('off');
  const q=new URLSearchParams(location.search).get('kode')||(location.hash.match(/kode=([A-Za-z0-9]+)/)||[])[1];
- if(q){S.kode=String(q).toUpperCase();go('cek')}else go('home')})();
+ if(q){S.kode=String(q).toUpperCase();go('cek')}else{const vv=new URLSearchParams(location.search).get('v');go(['book','cek','login'].includes(vv)?vv:'home')}pwaInit();offDraw()})();
 </script>
